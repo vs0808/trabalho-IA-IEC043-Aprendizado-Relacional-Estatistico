@@ -1,0 +1,13 @@
+cliente_id,renda_mensal,score_classico,inadimplente_historico
+joao,5200,750,0
+ana,3100,610,0
+carlos,1800,420,1
+daniel,1200,350,1
+maria,4500,680,0
+luiza,3900,640,0
+fernando,1600,390,1
+beatriz,2800,560,0
+ricardo,2300,500,1
+paulo,1400,370,1
+julia,4100,690,0
+marcos,2600,530,0
